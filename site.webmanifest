@@ -1,0 +1,17 @@
+{
+  "name": "NEON VANGUARD",
+  "short_name": "NEON VANGUARD",
+  "description": "Game bắn súng sinh tồn khoa học viễn tưởng.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#060913",
+  "theme_color": "#060913",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

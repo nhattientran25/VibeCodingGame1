@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="background">
+      <stop stop-color="#101c35"/>
+      <stop offset="1" stop-color="#060913"/>
+    </radialGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#00f3ff" stroke-opacity=".13"/>
+    </pattern>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="600" cy="238" r="91" fill="#00f3ff" fill-opacity=".07" stroke="#00f3ff" stroke-opacity=".5" stroke-width="2"/>
+  <path d="m600 155 48 94-48-20-48 20z" fill="#00f3ff" fill-opacity=".2" stroke="#00f3ff" stroke-width="5" stroke-linejoin="round" filter="url(#glow)"/>
+  <circle cx="600" cy="224" r="10" fill="#00f3ff" filter="url(#glow)"/>
+  <text x="600" y="406" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="54" font-weight="800" text-anchor="middle" letter-spacing="7">NEON VANGUARD</text>
+  <text x="600" y="460" fill="#67e8f9" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">BẮN SÚNG NHẬP VAI • SINH TỒN QUA CÁC ĐỢT QUÁI</text>
+</svg>
